@@ -1,0 +1,15 @@
+{
+    "version": "0.2.1",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/murphships/portblock/releases/download/v0.2.1/portblock_0.2.1_windows_amd64.zip",
+            "bin": [
+                "portblock.exe"
+            ],
+            "hash": "5479297a881990806d7a12d61f891f06a4cda1116cedaf73a8b230bc2911896e"
+        }
+    },
+    "homepage": "https://github.com/murphships/portblock",
+    "license": "MIT",
+    "description": "mock APIs that actually behave like real ones"
+}
